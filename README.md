@@ -5,7 +5,7 @@
 📧 [giancuneo@gmail.com](mailto:giancuneo@gmail.com)  
 🔗 [LinkedIn](https://www.linkedin.com/in/gvillamonte/)
 
-I work at the intersection of ecology, biodiversity monitoring, geospatial analysis, product sustainability assessment, and environmental data science. My background combines field ecology in Andean and Amazonian ecosystems, environmental impact assessment, remote sensing, life-cycle assessment, and reproducible analytical workflows in R, Python, SQL, and GIS tools (e.g., QGI, ArcGIS, Google Earth Engine).
+I work at the intersection of ecology, biodiversity monitoring, geospatial analysis, product sustainability assessment, and environmental data science. My background combines field ecology in Andean and Amazonian ecosystems, environmental impact assessment, remote sensing, life-cycle assessment, and reproducible analytical workflows in R, Python, SQL, and GIS tools (e.g., QGIS, ArcGIS, Google Earth Engine).
 
 This GitHub profile contains selected portfolio examples. Some professional work from product sustainability assessment, LCA automation and venture development cannot be shared publicly because it was developed in commercial or proprietary contexts. Where needed, portfolio examples are anonymized or synthetic while preserving the analytical structure.
 
